@@ -3,6 +3,7 @@
 # Approach: Print an upper pyramid (n rows), then a lower inverted pyramid (n - 1 rows)
 # Time: O(n^2)  Space: O(1)
 
+
 n = int(input("Enter number of rows for the upper half: "))
 
 # Upper half: widening pyramid
