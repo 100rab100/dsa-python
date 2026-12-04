@@ -4,6 +4,7 @@
 # Time: O(n^2)  Space: O(1)
 
 
+
 n = int(input("Enter number of rows for the upper half: "))
 
 # Upper half: widening pyramid
