@@ -5,6 +5,7 @@
 
 
 
+
 n = int(input("Enter number of rows for the upper half: "))
 
 # Upper half: widening pyramid
