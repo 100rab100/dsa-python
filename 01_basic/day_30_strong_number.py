@@ -3,6 +3,7 @@
 # Approach: Add the factorial of each digit and compare the total with the original number
 # Time: O(d)  Space: O(1)   (d = number of digits, each factorial takes at most 9 steps)
 
+
 n = int(input("Enter a number: "))
 
 original = n
