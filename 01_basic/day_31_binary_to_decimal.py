@@ -3,6 +3,7 @@
 # Approach: Take the last digit, multiply it by the matching power of 2, add it up, then drop the digit
 # Time: O(d)  Space: O(1)   (d = number of binary digits)
 
+
 n = int(input("Enter a binary number: "))
 
 if n < 0:
