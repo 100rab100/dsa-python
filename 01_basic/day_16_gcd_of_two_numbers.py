@@ -3,6 +3,7 @@
 # Approach: Count up from 1 to a and keep the largest common divisor found
 # Time: O(a)  Space: O(1)
 
+
 a = int(input("Enter first number: "))
 b = int(input("Enter second number: "))
 
