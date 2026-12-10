@@ -3,6 +3,7 @@
 # Approach: Outer loop for rows, inner loop prints the numbers 1 to i in row i
 # Time: O(n^2)  Space: O(1)
 
+
 n = int(input("Enter number of rows: "))
 
 for i in range(1, n + 1):
