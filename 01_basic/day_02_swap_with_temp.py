@@ -3,6 +3,7 @@
 # Approach: Store one value in temp, then overwrite a and b
 # Time: O(1)  Space: O(1)
 
+
 a = int(input("Enter first number: "))
 b = int(input("Enter second number: "))
 
