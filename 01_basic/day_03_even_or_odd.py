@@ -3,7 +3,6 @@
 # Approach: A number is even if it leaves remainder 0 when divided by 2
 # Time: O(1)  Space: O(1)
 
-
 n = int(input("Enter a number: "))
 
 if n % 2 == 0:
