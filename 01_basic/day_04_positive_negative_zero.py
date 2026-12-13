@@ -3,6 +3,7 @@
 # Approach: Compare the number with 0 using if-elif-else
 # Time: O(1)  Space: O(1)
 
+
 def check_number(n):
     if n > 0:
         return "Positive"
