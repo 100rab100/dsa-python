@@ -3,6 +3,7 @@
 # Approach: Apply the formula SI = (P * R * T) / 100
 # Time: O(1)  Space: O(1)
 
+
 def simple_interest(principal, rate, time):
     if principal < 0 or rate < 0 or time < 0:
         raise ValueError("Principal, rate and time must be non-negative")
