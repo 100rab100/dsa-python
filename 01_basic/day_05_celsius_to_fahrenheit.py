@@ -3,6 +3,7 @@
 # Approach: Apply the formula F = (C * 9 / 5) + 32
 # Time: O(1)  Space: O(1)
 
+
 celsius = float(input("Enter temperature in Celsius: "))
 
 fahrenheit = (celsius * 9 / 5) + 32
