@@ -3,6 +3,7 @@
 # Approach: Start with result = 1 and multiply it by every number from 1 to n
 # Time: O(n)  Space: O(1)
 
+
 n = int(input("Enter a number: "))
 
 if n < 0:
