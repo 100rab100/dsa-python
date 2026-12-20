@@ -3,6 +3,7 @@
 # Approach: while loop, take the last digit with % 10 and remove it with // 10
 # Time: O(d)  Space: O(1)   (d = number of digits)
 
+
 n = int(input("Enter a number: "))
 
 rev = 0
