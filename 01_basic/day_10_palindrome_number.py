@@ -3,6 +3,7 @@
 # Approach: Reverse the number with a while loop, then compare it with the original
 # Time: O(d)  Space: O(1)   (d = number of digits)
 
+
 n = int(input("Enter a number: "))
 
 original = n
