@@ -3,6 +3,7 @@
 # Approach: Keep the last two terms (a, b) and move them forward in a for loop
 # Time: O(n)  Space: O(1)
 
+
 n = int(input("Enter number of terms: "))
 
 if n <= 0:
