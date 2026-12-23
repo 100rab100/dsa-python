@@ -4,6 +4,7 @@
 # Time: O(n)  Space: O(1)
 
 
+
 n = int(input("Enter number of terms: "))
 
 if n <= 0:
