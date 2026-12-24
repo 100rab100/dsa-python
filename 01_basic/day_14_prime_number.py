@@ -1,7 +1,7 @@
 # Day 14: Check if a number is prime
 # Topic: Basic Programs
 # Approach: Check for a divisor from 2 up to the square root of n (for-else)
-# Time: O(sqrt(n))  Space: O(1)
+# Time: O(sqrt(n))  Space: O(1).
 
 import math
 
