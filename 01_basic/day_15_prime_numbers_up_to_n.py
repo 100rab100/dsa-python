@@ -3,7 +3,6 @@
 # Approach: For each number, use a flag and check divisors up to its square root
 # Time: O(n * sqrt(n))  Space: O(1)
 
-
 import math
 
 n = int(input("Enter a number: "))
