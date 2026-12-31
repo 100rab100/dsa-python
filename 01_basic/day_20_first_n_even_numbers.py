@@ -3,6 +3,7 @@
 # Approach: The k-th even number is 2 * k, so loop from 1 to n and print 2 * i
 # Time: O(n)  Space: O(1)
 
+
 n = int(input("Enter n: "))
 
 for i in range(1, n + 1):
