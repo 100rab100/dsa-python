@@ -3,6 +3,7 @@
 # Approach: Add all proper divisors (divisors excluding the number itself) and compare with n
 # Time: O(n)  Space: O(1)
 
+
 n = int(input("Enter a number: "))
 
 total = 0
