@@ -3,6 +3,7 @@
 # Approach: Read both inputs, convert text to numbers with float(), then add
 # Time: O(1)  Space: O(1)
 
+
 a = float(input("Enter first number: "))
 b = float(input("Enter second number: "))
 
