@@ -13,7 +13,7 @@ to optimized approaches.
 
 | # | Topic | Solved | Total | Days |
 |---|---|---|---|---|
-| 1 | Basic Programs | 0 | 50 | 1 - 50 |
+| 1 | Basic Programs | 38 | 50 | 1 - 50 |
 | 2 | Arrays | 0 | 50 | 51 - 100 |
 | 3 | Strings | 0 | 50 | 101 - 150 |
 | 4 | Sorting & Searching | 0 | 50 | 151 - 200 |
@@ -21,9 +21,9 @@ to optimized approaches.
 | 6 | Recursion | 0 | 30 | 231 - 260 |
 | 7 | Two Pointers | 0 | 30 | 261 - 290 |
 | 8 | Sliding Window | 0 | 30 | 291 - 320 |
-| | **Total** | **0** | **320** | |
+| | **Total** | **38** | **320** | |
 
-*Last updated: (add date)*
+*Last updated: 1 January 2027*
 
 ## Repo structure
 
@@ -39,6 +39,8 @@ dsa-python/
 ├── 07_two_pointers/
 └── 08_sliding_window/
 ```
+
+I add each folder when I reach that topic. Right now I'm on `01_basic`.
 
 Files are named by day, for example `day_01_hello_world.py`.
 
@@ -77,7 +79,7 @@ Requires Python 3.8 or higher. No extra libraries are needed.
 ## About me
 
 - Data engineer, working with Python and SQL
-- Also practising SQL daily (see my `sql-practice` repo)
-- Connect with me on LinkedIn: *https://www.linkedin.com/in/100abh-patil/*
+- Also practising SQL daily (see my [sql-practice](https://github.com/100rab100/sql-practice) repo)
+- [Portfolio](https://100rab100.github.io) | [LinkedIn](https://www.linkedin.com/in/100abh-patil/)
 
 If you have a better approach for any problem, feel free to open an issue or a pull request.
